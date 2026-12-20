@@ -28,7 +28,7 @@
     "次郎太刀"
   ],
   "battlefield": "江戸の記憶 鳥羽（2-1）",
-  "trigger": ""
+  "trigger": "出陣"
 },
 {
   "id": 4,
@@ -87,7 +87,7 @@
     "石切丸",
     "にっかり青江"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -97,7 +97,7 @@
     "厚藤四郎",
     "五虎退"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -107,7 +107,7 @@
     "蛍丸",
     "愛染国俊"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -117,7 +117,7 @@
     "三日月宗近",
     "骨喰藤四郎"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -127,7 +127,7 @@
     "小狐丸",
     "鳴狐"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -199,7 +199,7 @@
     "日本号",
     "御手杵"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -209,7 +209,7 @@
     "へし切長谷部",
     "日本号"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -219,7 +219,7 @@
     "へし切長谷部",
     "日本号"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣",
   "prerequisites": [
     {
@@ -267,7 +267,7 @@
     "数珠丸恒次",
     "山伏国広"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -297,7 +297,7 @@
     "ソハヤノツルキ",
     "山姥切国広"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -307,7 +307,7 @@
     "大典太光世",
     "前田藤四郎"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -317,7 +317,7 @@
     "ソハヤノツルキ",
     "物吉貞宗"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -547,7 +547,7 @@
     "獅子王",
     "小烏丸"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -567,7 +567,7 @@
     "千子村正",
     "蜻蛉切"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -577,7 +577,7 @@
     "へし切長谷部",
     "巴形薙刀"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -597,7 +597,7 @@
     "歌仙兼定",
     "篭手切江"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -607,7 +607,7 @@
     "平野藤四郎",
     "篭手切江"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -637,7 +637,7 @@
     "巴形薙刀",
     "静形薙刀"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -647,7 +647,7 @@
     "山姥切国広",
     "南泉一文字"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -657,7 +657,7 @@
     "南泉一文字",
     "山姥切長義"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -667,7 +667,7 @@
     "山姥切国広",
     "山姥切長義"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -677,7 +677,7 @@
     "山姥切国広・極",
     "山姥切長義"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -687,7 +687,7 @@
     "篭手切江",
     "豊前江"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "帰城後"
 },
 {
@@ -697,7 +697,7 @@
     "御手杵",
     "静形薙刀"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -707,7 +707,7 @@
     "骨喰藤四郎",
     "静形薙刀"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -763,7 +763,7 @@
     "白山吉光",
     "一期一振"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -773,7 +773,7 @@
     "肥前忠広",
     "陸奥守吉行"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -784,7 +784,7 @@
     "南海太郎朝尊",
     "陸奥守吉行"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -805,7 +805,7 @@
     "北谷菜切",
     "浦島虎徹"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -816,7 +816,7 @@
     "北谷菜切",
     "浦島虎徹"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣",
   "prerequisites": [
     {
@@ -870,7 +870,7 @@
     "桑名江",
     "豊前江"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -880,7 +880,7 @@
     "桑名江",
     "豊前江"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "帰城後",
   "prerequisites": [
     {
@@ -897,7 +897,7 @@
     "南海太郎朝尊",
     "水心子正秀"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -907,7 +907,7 @@
     "長曽祢虎徹",
     "源清麿"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -929,7 +929,7 @@
     "桑名江",
     "松井江"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "帰城後",
   "prerequisites": [
     {
@@ -946,7 +946,7 @@
     "南泉一文字",
     "山鳥毛"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -956,7 +956,7 @@
     "小豆長光",
     "山鳥毛"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -966,7 +966,7 @@
     "秋田藤四郎",
     "大典太光世"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1016,7 +1016,7 @@
     "数珠丸恒次",
     "鬼丸国綱"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1092,7 +1092,7 @@
     "江雪左文字",
     "地蔵行平"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1103,7 +1103,7 @@
     "北谷菜切",
     "治金丸"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1113,7 +1113,7 @@
     "北谷菜切",
     "治金丸"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1123,7 +1123,7 @@
     "千代金丸",
     "治金丸"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1133,7 +1133,7 @@
     "山鳥毛",
     "日光一文字"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1143,7 +1143,7 @@
     "南泉一文字",
     "日光一文字"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣",
   "prerequisites": [
     {
@@ -1160,7 +1160,7 @@
     "日本号",
     "日光一文字"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣",
   "prerequisites": [
     {
@@ -1215,7 +1215,7 @@
     "静形薙刀",
     "大千鳥十文字槍"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1252,7 +1252,7 @@
     "日光一文字",
     "一文字則宗"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣",
   "prerequisites": [
     {
@@ -1269,7 +1269,7 @@
     "南泉一文字",
     "一文字則宗"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1279,7 +1279,7 @@
     "大和守安定",
     "一文字則宗"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣",
   "prerequisites": [
     {
@@ -1310,7 +1310,7 @@
     "五月雨江",
     "村雲江"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "帰城後",
   "prerequisites": [
     {
@@ -1327,7 +1327,7 @@
     "日光一文字",
     "姫鶴一文字"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣",
   "prerequisites": [
     {
@@ -1344,7 +1344,7 @@
     "謙信景光",
     "姫鶴一文字"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1364,7 +1364,7 @@
     "燭台切光忠",
     "福島光忠"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1384,7 +1384,7 @@
     "小烏丸",
     "七星剣"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1394,7 +1394,7 @@
     "篭手切江",
     "稲葉江"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "帰城後",
   "prerequisites": [
     {
@@ -1448,7 +1448,7 @@
     "小烏丸",
     "抜丸"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1458,7 +1458,7 @@
     "石切丸",
     "抜丸"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1468,7 +1468,7 @@
     "歌仙兼定",
     "人間無骨"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1478,7 +1478,7 @@
     "和泉守兼定",
     "人間無骨"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1488,7 +1488,7 @@
     "岩融",
     "人間無骨"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1639,7 +1639,7 @@
     "人間無骨",
     "孫六兼元"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1649,7 +1649,7 @@
     "水心子正秀",
     "孫六兼元"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣",
   "prerequisites": [
     {
@@ -1683,7 +1683,7 @@
     "肥前忠広",
     "孫六兼元"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1693,7 +1693,7 @@
     "姫鶴一文字",
     "後家兼光"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1713,7 +1713,7 @@
     "五虎退",
     "後家兼光"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1723,7 +1723,7 @@
     "大倶利伽羅",
     "火車切"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1754,7 +1754,7 @@
     "五月雨江",
     "村雲江"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "帰城後",
   "prerequisites": [
     {
@@ -1772,7 +1772,7 @@
     "篭手切江",
     "富田江"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣",
   "prerequisites": [
     {
@@ -1789,7 +1789,7 @@
     "稲葉江",
     "富田江"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1799,7 +1799,7 @@
     "豊前江",
     "富田江"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣",
   "prerequisites": [
     {
@@ -1816,7 +1816,7 @@
     "鳴狐",
     "大慶直胤"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1856,7 +1856,7 @@
     "水心子正秀",
     "大慶直胤"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1866,7 +1866,7 @@
     "源清麿",
     "大慶直胤"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣",
   "prerequisites": [
     {
@@ -1893,7 +1893,7 @@
     "包丁藤四郎",
     "丙子椒林剣"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1913,7 +1913,7 @@
     "石田正宗",
     "九鬼正宗"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1923,7 +1923,7 @@
     "陸奥守吉行",
     "九鬼正宗"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1933,7 +1933,7 @@
     "毛利藤四郎",
     "九鬼正宗"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1943,7 +1943,7 @@
     "火車切",
     "九鬼正宗"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1953,7 +1953,7 @@
     "秋田藤四郎",
     "雲生"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1963,7 +1963,7 @@
     "姫鶴一文字",
     "道誉一文字"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1973,7 +1973,7 @@
     "小竜景光",
     "道誉一文字"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1983,7 +1983,7 @@
     "亀甲貞宗",
     "道誉一文字"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -1993,7 +1993,7 @@
     "京極正宗",
     "道誉一文字"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -2003,7 +2003,7 @@
     "雲生",
     "雲次"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -2013,7 +2013,7 @@
     "蛍丸",
     "面影"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -2023,7 +2023,7 @@
     "明石国行",
     "面影"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣",
   "prerequisites": [
     {
@@ -2040,7 +2040,7 @@
     "明石国行",
     "蛍丸"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣",
   "prerequisites": [
     {
@@ -2067,7 +2067,7 @@
     "笹貫",
     "古備前信房"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -2077,7 +2077,7 @@
     "八丁念仏",
     "古備前信房"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -2087,7 +2087,7 @@
     "大包平",
     "童子切安綱 剥落"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣",
   "prerequisites": [
     {
@@ -2104,7 +2104,7 @@
     "三日月宗近",
     "童子切安綱 剥落"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣",
   "prerequisites": [
     {
@@ -2131,7 +2131,7 @@
     "石田正宗",
     "童子切安綱 剥落"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -2141,7 +2141,7 @@
     "篭手切江",
     "倶利伽羅江"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -2161,7 +2161,7 @@
     "古今伝授の太刀",
     "倶利伽羅江"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣",
   "prerequisites": [
     {
@@ -2178,7 +2178,7 @@
     "不動行光",
     "倶利伽羅江"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣",
   "prerequisites": [
     {
@@ -2195,7 +2195,7 @@
     "祢々切丸",
     "三郎国宗"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -2232,7 +2232,7 @@
     "へし切長谷部",
     "安宅切"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣",
   "prerequisites": [
     {
@@ -2276,7 +2276,7 @@
     "鯰尾藤四郎",
     "二筋樋貞宗"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -2287,7 +2287,7 @@
     "雲次",
     "雲重"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -2297,7 +2297,7 @@
     "祢々切丸",
     "柏太刀"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -2307,7 +2307,7 @@
     "厚藤四郎",
     "柏太刀"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -2317,7 +2317,7 @@
     "笹貫",
     "波平行安"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -2344,7 +2344,7 @@
     "陸奥守吉行",
     "波平行安"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -2364,7 +2364,7 @@
     "白山吉光",
     "狐ヶ崎為次"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -2374,7 +2374,7 @@
     "太閤左文字",
     "桃太郎祐定"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -2384,7 +2384,7 @@
     "大般若長光",
     "桃太郎祐定"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -2394,7 +2394,7 @@
     "安宅切",
     "桃太郎祐定"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -2404,7 +2404,7 @@
     "後藤藤四郎",
     "朝倉藤四郎"
   ],
-  "battlefield": null,
+  "battlefield": "指定なし",
   "trigger": "出陣"
 },
 {
@@ -2416,5 +2416,48 @@
   ],
   "battlefield": "織豊の記憶 安土（3-4）",
   "trigger": "出陣"
+},
+{
+  "id": 201,
+  "name": "『躍動する蹴道を行け』",
+  "characters": [
+    "朝倉藤四郎",
+    "八八王国吉"
+  ],
+  "battlefield": "指定なし",
+  "trigger": "出陣"
+},
+{
+  "id": 202,
+  "name": "『海道一の弓取り』",
+  "characters": [
+    "江雪左文字",
+    "八八王国吉"
+  ],
+  "battlefield": "織豊の記憶 本能寺（3-2）",
+  "trigger": "出陣"
+},
+{
+  "id": 203,
+  "name": "『神烏に導かれ』",
+  "characters": [
+    "小烏丸",
+    "厳島の友成"
+  ],
+  "battlefield": "指定なし",
+  "trigger": "出陣"
+},
+{
+  "id": 204,
+  "name": "『陽だまりに鳥たち』",
+  "characters": [
+    "鶯丸",
+    "厳島の友成"
+  ],
+  "battlefield": "指定なし",
+  "trigger": "帰城後",
+  "prerequisites": [
+   "大包平を所持"
+  ]
 }
 ]
