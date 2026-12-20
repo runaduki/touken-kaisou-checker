@@ -5,6 +5,7 @@
   const STORAGE_KEY = "toukenRecollectionChecklist.v1";
 
   const battlefields = [
+    "指定なし",
     "維新の記憶 函館（1-1）",
     "維新の記憶 会津（1-2）",
     "維新の記憶 宇都宮（1-3）",
